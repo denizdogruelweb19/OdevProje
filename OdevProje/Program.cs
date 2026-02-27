@@ -1,0 +1,14 @@
+﻿Console.WriteLine("Birinci sayıyı Giriniz: ");
+int sayi1=Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("ikinci sayıyı Giriniz: ");
+int sayi2=Convert.ToInt32(Console.ReadLine());
+int toplam, fark, bolum, carpim;
+toplam = sayi1 + sayi2;
+fark = sayi1 - sayi2;
+bolum = sayi1 / sayi2;
+carpim = sayi1 * sayi2;
+Console.WriteLine($"Toplam: {toplam}");
+Console.WriteLine($"Fark: {fark}");
+Console.WriteLine($"Bölüm: {bolum}");
+Console.WriteLine($"Carpim: {carpim}");
+Console.ReadKey();
